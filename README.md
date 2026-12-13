@@ -6,9 +6,11 @@ Baixe e instale. O app se atualiza sozinho sempre que é aberto.
 |---|---|
 | Windows 10/11 (quase todos os PCs) | [FerramentasHub-Setup-Windows.exe](https://github.com/BernardoEkman23/ferramentas-hub-releases/releases/latest/download/FerramentasHub-Setup-Windows.exe) |
 | Windows 11 em notebook com chip ARM (Snapdragon) | [FerramentasHub-Setup-Windows-ARM.exe](https://github.com/BernardoEkman23/ferramentas-hub-releases/releases/latest/download/FerramentasHub-Setup-Windows-ARM.exe) |
-| Mac com chip Apple (M1, M2, M3, M4…) | [FerramentasHub-Mac-AppleSilicon.dmg](https://github.com/BernardoEkman23/ferramentas-hub-releases/releases/latest/download/FerramentasHub-Mac-AppleSilicon.dmg) |
-| Mac com Intel | [FerramentasHub-Mac-Intel.dmg](https://github.com/BernardoEkman23/ferramentas-hub-releases/releases/latest/download/FerramentasHub-Mac-Intel.dmg) |
+| Mac (qualquer um: chip Apple M1, M2, M3, M4… ou Intel i5, i7…) | [FerramentasHub-Mac.dmg](https://github.com/BernardoEkman23/ferramentas-hub-releases/releases/latest/download/FerramentasHub-Mac.dmg) |
+| Mac com chip Apple (download menor) | [FerramentasHub-Mac-AppleSilicon.dmg](https://github.com/BernardoEkman23/ferramentas-hub-releases/releases/latest/download/FerramentasHub-Mac-AppleSilicon.dmg) |
+| Mac com Intel (download menor) | [FerramentasHub-Mac-Intel.dmg](https://github.com/BernardoEkman23/ferramentas-hub-releases/releases/latest/download/FerramentasHub-Mac-Intel.dmg) |
 
-Não sabe qual é o seu? Baixe o primeiro. Para conferir: Configurações > Sistema > Sobre > Tipo de sistema.
+Windows: não sabe qual é o seu? Baixe o primeiro (para conferir: Configurações > Sistema > Sobre > Tipo de sistema).
+Mac: o primeiro funciona em todos.
 
 Esses links sempre baixam a versão mais recente.
